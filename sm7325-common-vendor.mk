@@ -298,6 +298,9 @@ PRODUCT_PACKAGES += \
     btaudio_offload_if \
     eglSubDriverAndroid \
     libEGL_adreno \
+    libFace3DTA \
+    libFace3D_hlos \
+    libface3d_dev \
     libGLESv1_CM_adreno \
     libGLESv2_adreno \
     libq3dtools_adreno \
